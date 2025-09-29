@@ -1,0 +1,128 @@
+Welch’s unequal-variance t-tests for visualisation/difference_classification/braak1_ab_petclass.png
+============================================================
+ABn vs ABp_MTLn_NEOn
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.00865918
+    95% confidence interval: (-0.01034, -0.006982)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-18
+
+Details:
+    number of observations:   [644,131]
+    t-statistic:              -10.193131385177637
+    degrees of freedom:       161.44232470157667
+    empirical standard error: 0.0008495115127775373
+
+Bonferroni-corrected p-value: 2.271e-18
+
+ABn vs ABp_MTLp_NEOn
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.0119429
+    95% confidence interval: (-0.01457, -0.009313)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-11
+
+Details:
+    number of observations:   [644,45]
+    t-statistic:              -9.129852770092677
+    degrees of freedom:       48.11675086954026
+    empirical standard error: 0.0013081134917028892
+
+Bonferroni-corrected p-value: 2.682e-11
+
+ABn vs ABp_MTLp_NEOp
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.0170849
+    95% confidence interval: (-0.01963, -0.01454)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-22
+
+Details:
+    number of observations:   [644,89]
+    t-statistic:              -13.305218140023875
+    degrees of freedom:       96.55150211891835
+    empirical standard error: 0.0012840730085150642
+
+Bonferroni-corrected p-value: 8.757e-23
+
+ABp_MTLn_NEOn vs ABp_MTLp_NEOn
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.0032837
+    95% confidence interval: (-0.00629, -0.0002776)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           0.0327
+
+Details:
+    number of observations:   [131,45]
+    t-statistic:              -2.1732929728477033
+    degrees of freedom:       81.35441119336208
+    empirical standard error: 0.0015109334838340227
+
+Bonferroni-corrected p-value: 0.196
+
+ABp_MTLn_NEOn vs ABp_MTLp_NEOp
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.00842569
+    95% confidence interval: (-0.01137, -0.005482)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-07
+
+Details:
+    number of observations:   [131,89]
+    t-statistic:              -5.654184898991631
+    degrees of freedom:       157.20904421114332
+    empirical standard error: 0.0014901686403198198
+
+Bonferroni-corrected p-value: 4.318e-07
+
+ABp_MTLp_NEOn vs ABp_MTLp_NEOp
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.00514199
+    95% confidence interval: (-0.008691, -0.001593)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           0.0049
+
+Details:
+    number of observations:   [45,89]
+    t-statistic:              -2.8699359041505925
+    degrees of freedom:       115.79113032221488
+    empirical standard error: 0.001791673428230202
+
+Bonferroni-corrected p-value: 0.02929
+

@@ -1,0 +1,8 @@
+Simple linear regression (ObservedMean ~ PredictedMean)
+N = 260
+Pearson r = 0.162
+p-value (correlation) = 0.0087835361
+
+Intercept (β₀) = 0.770 (95% CI [0.481, 1.058])
+Slope     (β₁) = 3.707 (95% CI [0.942, 6.471])
+  t = 2.640, p = 0.0087835361

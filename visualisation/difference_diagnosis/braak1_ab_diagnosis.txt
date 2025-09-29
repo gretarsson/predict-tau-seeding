@@ -1,0 +1,65 @@
+Welch’s unequal-variance t-tests for visualisation/difference_diagnosis/braak1_ab_diagnosis.png
+============================================================
+CN vs MCI
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.00442625
+    95% confidence interval: (-0.005586, -0.003267)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-12
+
+Details:
+    number of observations:   [501,588]
+    t-statistic:              -7.489590729566563
+    degrees of freedom:       1086.8235535503422
+    empirical standard error: 0.0005909867078367441
+
+Bonferroni-corrected p-value: 4.279e-13
+
+CN vs AD
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.0133993
+    95% confidence interval: (-0.01542, -0.01138)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-28
+
+Details:
+    number of observations:   [501,155]
+    t-statistic:              -13.06589724953475
+    degrees of freedom:       213.40506699586766
+    empirical standard error: 0.0010255149004791614
+
+Bonferroni-corrected p-value: 1.413e-28
+
+MCI vs AD
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.00897302
+    95% confidence interval: (-0.01102, -0.00693)
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-14
+
+Details:
+    number of observations:   [588,155]
+    t-statistic:              -8.653551937184647
+    degrees of freedom:       222.79278695857565
+    empirical standard error: 0.0010369179978754165
+
+Bonferroni-corrected p-value: 3.021e-15
+

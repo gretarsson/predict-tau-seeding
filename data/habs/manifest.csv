@@ -1,0 +1,6 @@
+"ID","name","versionNumber","contentType","dataFileSizeBytes","createdBy","createdOn","modifiedBy","modifiedOn","parentId","synapseURL","dataFileMD5Hex"
+"syn65661117","image_folder_links.xlsx","1","application/vnd.openxmlformats-officedocument.spreadsheetml.sheet","9840","3461881","1742594534886","3461881","1742594534886","syn65595279","https://www.synapse.org/#!Synapse:syn65661117.1","0f2936f98f348d90e72dcd20651d2b02"
+"syn65661114","HABS_PDR3_FDG_FS6_SUVR.csv","1","text/csv","488803","3461881","1742594499289","3461881","1742594499289","syn65595279","https://www.synapse.org/#!Synapse:syn65661114.1","c45f6899d92324d1dc5b8deb14d3159c"
+"syn65661113","HABS_PDR3_FTP_FS6_SUVR.csv","1","text/csv","670248","3461881","1742594496013","3461881","1742594496013","syn65595279","https://www.synapse.org/#!Synapse:syn65661113.1","6652e0be032a3e0f52e2db97ef170193"
+"syn65661112","HABS_PDR3_MRI_ADNI_XSec_FS6.csv","1","text/csv","1443057","3461881","1742594492376","3461881","1742594492376","syn65595279","https://www.synapse.org/#!Synapse:syn65661112.1","cb8e805ce69da87d480e803f49d0e729"
+"syn65661115","HABS_PDR3_PIB_FS6_DVR_SUVR.csv","1","text/csv","2024442","3461881","1742594504678","3461881","1742594504678","syn65595279","https://www.synapse.org/#!Synapse:syn65661115.1","7169bfe5a7fc2e1dacdd05bf6bc8ef9d"

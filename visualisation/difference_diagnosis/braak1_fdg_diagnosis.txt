@@ -1,0 +1,65 @@
+Welch’s unequal-variance t-tests for visualisation/difference_diagnosis/braak1_fdg_diagnosis.png
+============================================================
+CN vs MCI
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.000826743
+    95% confidence interval: (-0.001985, 0.0003319)
+
+Test summary:
+    outcome with 95% confidence: fail to reject h_0
+    two-sided p-value:           0.1615
+
+Details:
+    number of observations:   [174,293]
+    t-statistic:              -1.402248917144819
+    degrees of freedom:       456.1348063901634
+    empirical standard error: 0.0005895836297669508
+
+Bonferroni-corrected p-value: 0.4846
+
+CN vs AD
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.00238205
+    95% confidence interval: (-0.005219, 0.0004551)
+
+Test summary:
+    outcome with 95% confidence: fail to reject h_0
+    two-sided p-value:           0.0985
+
+Details:
+    number of observations:   [174,60]
+    t-statistic:              -1.6749941930165957
+    degrees of freedom:       68.87732703930737
+    empirical standard error: 0.0014221233782383206
+
+Bonferroni-corrected p-value: 0.2954
+
+MCI vs AD
+Two sample t-test (unequal variance)
+------------------------------------
+Population details:
+    parameter of interest:   Mean difference
+    value under h_0:         0
+    point estimate:          -0.00155531
+    95% confidence interval: (-0.00442, 0.001309)
+
+Test summary:
+    outcome with 95% confidence: fail to reject h_0
+    two-sided p-value:           0.2827
+
+Details:
+    number of observations:   [293,60]
+    t-statistic:              -1.0824388924912427
+    degrees of freedom:       71.7813603230104
+    empirical standard error: 0.0014368528373142275
+
+Bonferroni-corrected p-value: 0.848
+

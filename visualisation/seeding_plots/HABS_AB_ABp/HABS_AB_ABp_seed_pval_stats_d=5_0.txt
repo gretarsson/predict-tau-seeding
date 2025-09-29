@@ -1,0 +1,2 @@
+Stage1: obs=0, null μ=0.0, σ=0.0, z=NaN, p=1.0
+Stage2: obs=0, null μ=0.0, σ=0.0, z=NaN, p=1.0

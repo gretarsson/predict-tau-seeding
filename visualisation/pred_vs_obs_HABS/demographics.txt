@@ -1,0 +1,16 @@
+\begin{tabular}{lcc}
+\toprule
+ & FDG & AB \\
+\midrule
+N & 116 & 255 \\
+Age & 74.4 ± 7.7 & 76.6 ± 9.2 \\
+Gender & 0.57 & 0.61 \\
+Education & 15.9 & 16.2 \\
+CN & 0.99 & 0.93 \\
+MCI & 0.01 & 0.05 \\
+AD & 0.0 & 0.02 \\
+APOE4 & 0.3 & 0.27 \\
+Cent. & -1.0 & -1.0 \\
+Cent. std. & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}

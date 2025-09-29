@@ -1,0 +1,15 @@
+Approximate two sample Kolmogorov-Smirnov test
+----------------------------------------------
+Population details:
+    parameter of interest:   Supremum of CDF differences
+    value under h_0:         0.0
+    point estimate:          0.229495
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-07
+
+Details:
+    number of observations:   [535,259]
+    KS-statistic:              3.0317270294030436
+

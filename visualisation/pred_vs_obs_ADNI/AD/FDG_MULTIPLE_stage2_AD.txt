@@ -1,0 +1,18 @@
+Multiple linear regression (ObservedMean ~ PredictedMean + ...)
+N = 68
+Multiple R  = 0.428
+R²           = 0.183
+F(4,63)     = 3.54, p = 0.0115
+
+Unstandardized coefficients:
+   (Intercept) : β=-0.385  95%CI=[-2.610, 1.840]  t=-0.35  p=0.7308
+ PredictedMean : β= 23.669  95%CI=[ 2.981, 44.358]  t= 2.29  p=0.0256
+           Age : β=-0.009  95%CI=[-0.018,-0.001]  t=-2.20  p=0.0317
+     Sex: Male : β= 0.001  95%CI=[-0.151, 0.153]  t= 0.01  p=0.9883
+APOE4_status: APOE4+ : β= 0.140  95%CI=[-0.008, 0.288]  t= 1.89  p=0.0639
+
+Standardized coefficients:
+ PredictedMean : std β= 0.282  95%CI=[ 0.035, 0.528]
+           Age : std β=-0.258  95%CI=[-0.493,-0.023]
+     Sex: Male : std β= 0.002  95%CI=[-0.241, 0.244]
+APOE4_status: APOE4+ : std β= 0.218  95%CI=[-0.013, 0.449]

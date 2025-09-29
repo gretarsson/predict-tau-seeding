@@ -1,0 +1,6 @@
+entorhinal
+Right-Hippocampus
+Right-Amygdala
+entorhinal
+Left-Hippocampus
+Left-Amygdala
